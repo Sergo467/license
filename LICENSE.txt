@@ -1,0 +1,42 @@
+Last Update: August 12, 2025
+
+All Rights Reserved
+
+Copyright (c) 2025 Sergo467
+
+This license applies to all Minecraft Java Edition mods by Sergo467. All rights not expressly granted are reserved.
+
+Modpacks:
+- Include mods in non-commercial modpacks on any platform.
+- Use mods in their original, unmodified form.
+- Do not use mod names in modpack titles.
+- Attribution is optional but appreciated. If you choose to credit the author, please use the name Sergo467 and include a link to the author’s official project pages.
+- No need to request permission for modpack inclusion.
+
+Media:
+- Use mods in videos, streams, or similar media on any platform.
+- Do not miscredit mods or link to unauthorized repost sites.
+- Attribution is optional but appreciated. If you choose to credit the author, please use the name Sergo467 and include a link to the author’s official project pages.
+
+Republishing on Localized Platforms:
+- You may translate mod descriptions and repost them on local platforms, provided:
+  - The repost is marked as unofficial and not associated with the author.
+  - No mod files are re-uploaded; link to original uploads on the author’s official project pages.
+  - The repost is non-commercial, with no direct or indirect monetary gain or purpose.
+    This includes, but is not limited to, monetization through advertisements, subscriptions, donations, or any other revenue-generating mechanisms.
+    For example, using translated mod descriptions on a platform with paid access or ad revenue is considered commercial use and is prohibited.
+
+Republishing Mod Files:
+- Publicly reuploading, rehosting, or distributing mod files is prohibited.
+- You are allowed to make changes to the mod files if you are not publishing them publicly, i.e. they are only shared with your friends, family, or community.
+- If you have made changes to the mod, you must make your users aware that they are using a modified version of the mod.
+
+No Warranty:
+- Mods are provided "as is." Sergo467 is not liable for any damages from their use.
+
+Contact Information:
+- For inquiries, permissions, or to report violations, please contact Sergo467 via the author’s official project pages.
+
+
+
+
